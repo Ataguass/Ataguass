@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # Saugata Nath
@@ -10,7 +9,7 @@ Building web applications, mobile experiences, and reliable backend systems.
 
 [Portfolio](https://saugatanath.me) · [GitHub](https://github.com/Ataguass) · [LinkedIn](https://www.linkedin.com/in/saugata-nath-a604a2321/) · [Email](mailto:polnath471@gmail.com)
 
-**Think. Build. Repeat.**
+*Think. Build. Repeat.*
 
 </div>
 
@@ -22,106 +21,86 @@ I'm **Saugata Nath**, known online as **Ataguas** — a Web and App Developer in
 
 I work across frontend development, mobile applications, backend engineering, database design, and real-time application features.
 
-I believe in learning through implementation: understanding the problem, designing the architecture, writing maintainable code, testing functionality, and continuously improving the product.
-
 - **Development:** Full-stack web and mobile applications.
 - **Backend:** API development, database architecture, authentication, and real-time systems.
 - **Interests:** Application security, scalable architecture, and software engineering.
 - **Exploring:** Data science, machine learning, AI agents, and workflow automation.
 
-## Technical Stack
+## Tech Stack
 
-**Languages**
+<div align="center">
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+### Languages
+<img src="https://skillicons.dev/icons?i=ts,js,py&perline=8" alt="TypeScript, JavaScript, Python" />
 
-**Frontend & Mobile**
+### Frontend & Mobile
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&perline=8" alt="React, Next.js, Tailwind CSS" />
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+### Backend & Databases
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,redis,firebase&perline=8" alt="Node.js, Express, PostgreSQL, Prisma, Redis, Firebase" />
 
-**Backend & Databases**
+### Tools & Platforms
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma&perline=8" alt="Git, GitHub, Docker, Postman, Figma" />
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
+</div>
 
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+<sub>Technologies shown are used across my projects; experience and depth vary by tool.</sub>
 
 ## Featured Projects
 
-### 01. ChatApp
+### 01 · [ChatApp](https://github.com/Ataguass/chatapp)
 **Real-time messaging application**
 
 A messaging platform project focused on authentication, conversations, real-time communication, private media, and web application functionality.
 
-**Technologies:** TypeScript · React · Next.js · Node.js · Socket.IO · PostgreSQL · Redis
-
-[View Repository →](https://github.com/Ataguass/chatapp)
+**Stack:** TypeScript · React · Next.js · Node.js · Socket.IO · PostgreSQL · Redis
 
 ---
 
-### 02. Multi-Tenant Canteen Management System
+### 02 · [Multi-Tenant Canteen Management System](https://github.com/Ataguass/final-canteen-app)
 **Management platform for educational institutions**
 
 A multi-institution canteen management solution covering mobile ordering, administration, point-of-sale workflows, and kitchen operations.
 
-**Technologies:** React Native · Expo · Next.js · Node.js · Prisma · PostgreSQL
-
-[View Repository →](https://github.com/Ataguass/final-canteen-app)
+**Stack:** React Native · Expo · Next.js · Node.js · Prisma · PostgreSQL
 
 ---
 
-### 03. Fake Review Detector
+### 03 · [Fake Review Detector](https://github.com/Ataguass/Fake-Review-Detector)
 **Machine learning and NLP project**
 
 A product-review classification project exploring text-based features and machine-learning techniques to identify potentially misleading reviews.
 
-**Technologies:** Python · Pandas · scikit-learn · TF-IDF · Logistic Regression · Streamlit
-
-[View Repository →](https://github.com/Ataguass/Fake-Review-Detector)
+**Stack:** Python · Pandas · scikit-learn · TF-IDF · Logistic Regression · Streamlit
 
 ---
 
-### 04. Personal Portfolio
+### 04 · [Personal Portfolio](https://github.com/Ataguass/my-portfolio)
 **Developer portfolio website**
 
 A personal space to showcase my projects, development experience, and technical interests.
 
-[Visit Website →](https://saugatanath.me)
+[Visit saugatanath.me →](https://saugatanath.me)
 
 ## Currently Exploring
 
 - Data analysis and machine-learning fundamentals.
 - Natural Language Processing and model evaluation.
 - AI agents and LLM-powered applications.
-- Workflow automation and n8n.
+- Workflow automation with n8n.
 - Backend architecture and application security.
 
-## Connect With Me
+## Get In Touch
 
-I'm open to connecting with developers, collaborating on meaningful projects, and exploring opportunities in software development.
+<div align="center">
 
-- **Website:** https://saugatanath.me
-- **LinkedIn:** https://www.linkedin.com/in/saugata-nath-a604a2321/
-- **Instagram:** [@saugataaa._](https://www.instagram.com/saugataaa._/)
-- **Email:** polnath471@gmail.com
+<a href="https://saugatanath.me"><img src="https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://github.com/Ataguass"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/saugata-nath-a604a2321/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/saugataaa._/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="mailto:polnath471@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+</div>
 
 ---
 
