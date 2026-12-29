@@ -30,11 +30,11 @@ I work across frontend development, mobile applications, backend engineering, da
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,bash,powershell,html,css,react,nextjs,nodejs,express,postgres,prisma,redis,firebase,git,github,docker,postman,figma&perline=9" alt="TypeScript, JavaScript, Python, Bash, PowerShell, HTML, CSS, React, Next.js, Node.js, Express, PostgreSQL, Prisma, Redis, Firebase, Git, GitHub, Docker, Postman, Figma" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,bash,powershell,html,css,react,nextjs,nodejs,express,postgres,prisma,redis,firebase,mysql,supabase,kubernetes,androidstudio,linux,nginx,vercel,git,github,docker,postman,figma&perline=9" alt="TypeScript, JavaScript, Python, Bash, PowerShell, HTML, CSS, React, Next.js, Node.js, Express, PostgreSQL, Prisma, Redis, Firebase, MySQL, Supabase, Kubernetes, Android Studio, Linux, Nginx, Vercel, Git, GitHub, Docker, Postman, Figma" />
 
 </div>
 
-<sub>Icons by <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a>.</sub>
+<sub>Icons by <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a>. The icon grid includes tools and technologies at different stages of hands-on use and learning.</sub>
 
 ## Featured Projects
 
