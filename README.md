@@ -30,24 +30,11 @@ I work across frontend development, mobile applications, backend engineering, da
 
 <div align="center">
 
-### Programming & Scripting
-<img src="https://skillicons.dev/icons?i=ts,js,py,bash,powershell&perline=8" alt="TypeScript, JavaScript, Python, Bash, PowerShell" />
-
-### Web Fundamentals
-<img src="https://skillicons.dev/icons?i=html,css,tailwind&perline=8" alt="HTML, CSS, Tailwind CSS" />
-
-### Frontend & Mobile
-<img src="https://skillicons.dev/icons?i=react,nextjs&perline=8" alt="React, Next.js" />
-
-### Backend & Databases
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,redis,firebase&perline=8" alt="Node.js, Express, PostgreSQL, Prisma, Redis, Firebase" />
-
-### Tools & Platforms
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma&perline=8" alt="Git, GitHub, Docker, Postman, Figma" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,bash,powershell,html,css,react,nextjs,nodejs,express,postgres,prisma,redis,firebase,git,github,docker,postman,figma&perline=9" alt="TypeScript, JavaScript, Python, Bash, PowerShell, HTML, CSS, React, Next.js, Node.js, Express, PostgreSQL, Prisma, Redis, Firebase, Git, GitHub, Docker, Postman, Figma" />
 
 </div>
 
-<sub>Icons are provided by <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a>. Technologies shown are used across my projects; experience and depth vary by tool.</sub>
+<sub>Icons by <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a>.</sub>
 
 ## Featured Projects
 
