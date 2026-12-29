@@ -17,7 +17,7 @@ Building web applications, mobile experiences, and reliable backend systems.
 
 ## About Me
 
-I'm **Saugata Nath**, known online as **Ataguas** — a Web and App Developer interested in building practical software and solving real-world problems through technology.
+Hey, I'm **Saugata (Ataguas)**. I love building apps, experimenting with technology, and learning something new with every project I work on.
 
 I work across frontend development, mobile applications, backend engineering, database design, and real-time application features.
 
