@@ -34,8 +34,6 @@ I work across frontend development, mobile applications, backend engineering, da
 
 </div>
 
-<sub>Icons by <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a>. The icon grid includes tools and technologies at different stages of hands-on use and learning.</sub>
-
 ## Featured Projects
 
 ### 01 · [ChatApp](https://github.com/Ataguass/chatapp)
