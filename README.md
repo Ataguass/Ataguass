@@ -30,11 +30,14 @@ I work across frontend development, mobile applications, backend engineering, da
 
 <div align="center">
 
-### Languages
-<img src="https://skillicons.dev/icons?i=ts,js,py&perline=8" alt="TypeScript, JavaScript, Python" />
+### Programming & Scripting
+<img src="https://skillicons.dev/icons?i=ts,js,py,bash,powershell&perline=8" alt="TypeScript, JavaScript, Python, Bash, PowerShell" />
+
+### Web Fundamentals
+<img src="https://skillicons.dev/icons?i=html,css,tailwind&perline=8" alt="HTML, CSS, Tailwind CSS" />
 
 ### Frontend & Mobile
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&perline=8" alt="React, Next.js, Tailwind CSS" />
+<img src="https://skillicons.dev/icons?i=react,nextjs&perline=8" alt="React, Next.js" />
 
 ### Backend & Databases
 <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,redis,firebase&perline=8" alt="Node.js, Express, PostgreSQL, Prisma, Redis, Firebase" />
@@ -44,7 +47,7 @@ I work across frontend development, mobile applications, backend engineering, da
 
 </div>
 
-<sub>Technologies shown are used across my projects; experience and depth vary by tool.</sub>
+<sub>Icons are provided by <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a>. Technologies shown are used across my projects; experience and depth vary by tool.</sub>
 
 ## Featured Projects
 
@@ -94,10 +97,10 @@ A personal space to showcase my projects, development experience, and technical 
 
 <div align="center">
 
-<a href="https://saugatanath.me"><img src="https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://github.com/Ataguass"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/saugata-nath-a604a2321/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://www.instagram.com/saugataaa._/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://saugatanath.me"><img src="https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="mailto:polnath471@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
