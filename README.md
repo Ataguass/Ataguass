@@ -87,6 +87,8 @@ A personal space to showcase my projects, development experience, and technical 
 <a href="https://www.instagram.com/saugataaa._/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="https://saugatanath.me"><img src="https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="mailto:polnath471@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.buymeacoffee.com/saugataaa"><img src="https://img.shields.io/badge/BUY%20ME%20A%20COFFEE-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" /></a>
+<a href="https://paypal.me/Saugataaa?locale.x=en_GB&country.x=IN"><img src="https://img.shields.io/badge/PAYPAL-SUPPORT%20ME-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Donate with PayPal" /></a>
 
 </div>
 
